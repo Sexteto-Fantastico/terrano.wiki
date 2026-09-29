@@ -1,0 +1,1 @@
+Essas documentações foram feitas pelos desenvolvedores do projeto.
