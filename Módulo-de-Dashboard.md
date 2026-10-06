@@ -1,0 +1,1 @@
+Esse módulo tem o intuito de visualizar de maneira clara a situação atual do almoxarifado.
