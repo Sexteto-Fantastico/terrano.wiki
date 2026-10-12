@@ -1,1 +1,0 @@
-Esse módulo tem o intuito de controlar os produtos que a empresa necessita, proporcionando um ambiente onde funcionários podem requisitar produtos e o gestor de estoque pode aprovar/negar o pedido.  

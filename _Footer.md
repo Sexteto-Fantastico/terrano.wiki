@@ -1,1 +1,1 @@
-Essas documentações foram feitas pelos desenvolvedores do projeto.
+Guia do Usuário do Terrano · [Voltar ao início](Home)
