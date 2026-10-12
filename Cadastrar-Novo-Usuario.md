@@ -5,11 +5,11 @@ Dar acesso ao Terrano a uma nova pessoa, com o perfil e o departamento corretos.
 
 ## 2. Antes de começar
 - Você precisa de permissão para visualizar Usuários.
-- O **perfil de acesso** e o **departamento** da pessoa precisam existir. Se faltar o perfil, veja [Criar Perfil de Acesso](Fluxos/Criar-Perfil-de-Acesso). Se faltar o departamento, veja [Departamentos](Paginas/Departamentos).
+- O **perfil de acesso** e o **departamento** da pessoa precisam existir. Se faltar o perfil, veja [Criar Perfil de Acesso](Criar-Perfil-de-Acesso). Se faltar o departamento, veja [Departamentos](Departamentos).
 - Defina uma **senha temporária** com pelo menos 8 caracteres.
 
 ## 3. Passo a passo
-1. Abra [Usuários](Paginas/Usuarios) e clique em **Adicionar**.
+1. Abra [Usuários](Usuarios) e clique em **Adicionar**.
 2. Preencha **Nome**, **E-mail** e **Usuário**.
 3. Escolha o **Perfil de acesso** e o **Departamento**.
 4. Digite a **Senha temporária**.
@@ -23,12 +23,12 @@ Aparece "Usuário criado com sucesso!". O usuário surge na lista, e a pessoa en
 
 ## 5. Problemas comuns
 - **Mensagem de erro ao salvar**: pode ser, por exemplo, e-mail ou usuário já cadastrados. Leia o texto e corrija.
-- **A pessoa não vê uma tela no menu**: ajuste as permissões do perfil em [Perfis de Acesso](Paginas/Perfis-de-Acesso).
+- **A pessoa não vê uma tela no menu**: ajuste as permissões do perfil em [Perfis de Acesso](Perfis-de-Acesso).
 - **A pessoa não consegue entrar**: confira se o usuário está **ativo** e se o e-mail e a senha foram passados corretamente.
 - **O CPF e o telefone não ganham pontuação**: o sistema grava exatamente o que for digitado.
 
 ## 6. Veja também
-- [Usuários](Paginas/Usuarios)
-- [Perfis de Acesso](Paginas/Perfis-de-Acesso)
+- [Usuários](Usuarios)
+- [Perfis de Acesso](Perfis-de-Acesso)
 - [Perfis e Permissões](Perfis-e-Permissoes)
 - [Primeiros Passos](Primeiros-Passos)

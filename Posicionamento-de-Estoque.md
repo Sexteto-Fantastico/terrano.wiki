@@ -8,8 +8,8 @@ Usuários com permissão para visualizar **Posição de estoque**.
 
 ## 3. Como chegar até ela
 - Menu lateral: **Relatórios** > **Posicionamento de estoque**.
-- Tela [Dashboard](Paginas/Dashboard): link **Ver mais**, no bloco "Estoque Baixo".
-- Tela [Início](Paginas/Inicio): cartão **Relatórios**.
+- Tela [Dashboard](Dashboard): link **Ver mais**, no bloco "Estoque Baixo".
+- Tela [Início](Inicio): cartão **Relatórios**.
 
 O título da tela é "Posicionamento de estoque".
 
@@ -58,21 +58,21 @@ O título da tela é "Posicionamento de estoque".
 
 **Ver as movimentações de um produto**
 1. Na linha do produto, clique no ícone de histórico (**Ver rastreamento do produto**).
-2. O sistema abre o [Rastreamento de Produto](Paginas/Rastreamento-de-Produto) com o produto já escolhido.
+2. O sistema abre o [Rastreamento de Produto](Rastreamento-de-Produto) com o produto já escolhido.
 
 ## 7. Mensagens e erros comuns
 - **"Nenhum produto encontrado"**: "Não encontramos nenhum resultado para a sua busca. Tente verificar a ortografia ou usar o código do produto." Use o botão **Limpar busca**.
-- **"Este almoxarifado está vazio"**: "Ainda não há produtos alocados para cá. Faça uma entrada de estoque ou cadastre novos itens para começar." O botão **Realizar entrada de estoque** abre [Entradas de Estoque](Paginas/Entradas-de-Estoque).
+- **"Este almoxarifado está vazio"**: "Ainda não há produtos alocados para cá. Faça uma entrada de estoque ou cadastre novos itens para começar." O botão **Realizar entrada de estoque** abre [Entradas de Estoque](Entradas-de-Estoque).
 
 ![Estoque sem produtos](imagens/posicionamento-vazio.png)
 
 ## 8. Dicas
-> **Dica:** os status são calculados pelo sistema, comparando a quantidade com o estoque mínimo e o máximo cadastrados no [produto](Paginas/Produtos). *(A confirmar.)*
+> **Dica:** os status são calculados pelo sistema, comparando a quantidade com o estoque mínimo e o máximo cadastrados no [produto](Produtos). *(A confirmar.)*
 
-> **Dica:** a tela não tem filtro por status. Para ver só os produtos com estoque baixo, use o bloco "Estoque Baixo" do [Dashboard](Paginas/Dashboard).
+> **Dica:** a tela não tem filtro por status. Para ver só os produtos com estoque baixo, use o bloco "Estoque Baixo" do [Dashboard](Dashboard).
 
 ## 9. Veja também
-- [Consultar Saldo e Histórico de um Produto](Fluxos/Consultar-Saldo-e-Historico-de-um-Produto)
-- [Rastreamento de Produto](Paginas/Rastreamento-de-Produto)
-- [Entradas de Estoque](Paginas/Entradas-de-Estoque)
-- [Estoques](Paginas/Estoques)
+- [Consultar Saldo e Histórico de um Produto](Consultar-Saldo-e-Historico-de-um-Produto)
+- [Rastreamento de Produto](Rastreamento-de-Produto)
+- [Entradas de Estoque](Entradas-de-Estoque)
+- [Estoques](Estoques)

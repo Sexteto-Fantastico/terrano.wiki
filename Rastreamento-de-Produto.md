@@ -8,7 +8,7 @@ Usuários com permissão para visualizar **Rastreio de produto**.
 
 ## 3. Como chegar até ela
 - Menu lateral: **Relatórios** > **Rastreamento de Produto**.
-- Tela [Posicionamento de Estoque](Paginas/Posicionamento-de-Estoque): ícone de histórico na linha do produto (já abre com o produto escolhido).
+- Tela [Posicionamento de Estoque](Posicionamento-de-Estoque): ícone de histórico na linha do produto (já abre com o produto escolhido).
 
 O título da tela é "Rastreamento de Produto".
 
@@ -75,7 +75,7 @@ A tabela tem paginação (10 linhas por página, por padrão).
 > **Dica:** a busca de texto procura somente nas movimentações já carregadas.
 
 ## 9. Veja também
-- [Consultar Saldo e Histórico de um Produto](Fluxos/Consultar-Saldo-e-Historico-de-um-Produto)
-- [Posicionamento de Estoque](Paginas/Posicionamento-de-Estoque)
-- [Entradas de Estoque](Paginas/Entradas-de-Estoque)
-- [Saídas de Estoque](Paginas/Saidas-de-Estoque)
+- [Consultar Saldo e Histórico de um Produto](Consultar-Saldo-e-Historico-de-um-Produto)
+- [Posicionamento de Estoque](Posicionamento-de-Estoque)
+- [Entradas de Estoque](Entradas-de-Estoque)
+- [Saídas de Estoque](Saidas-de-Estoque)

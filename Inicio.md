@@ -22,12 +22,12 @@ Todo usuário logado. Os atalhos que aparecem dependem das permissões do seu pe
 
 | Nome | O que faz | Obrigatório? | Observações |
 |---|---|---|---|
-| Cadastros | Abre [Produtos](Paginas/Produtos) (texto "Produtos, marcas, categorias e mais") | Não | |
-| Transações | Abre [Compras](Paginas/Compras) (texto "Compras, entradas e saídas") | Não | |
-| Requisições | Abre [Solicitações de Material](Paginas/Solicitacoes-de-Material) | Não | |
-| Relatórios | Abre [Posicionamento de Estoque](Paginas/Posicionamento-de-Estoque) | Não | |
-| Controle de Acesso | Abre [Usuários](Paginas/Usuarios) (texto "Usuários e perfis") | Não | |
-| Dashboard Administrativo – Acessar | Abre o [Dashboard](Paginas/Dashboard) | Não | Texto: "Acesse métricas, indicadores e relatórios gerenciais" |
+| Cadastros | Abre [Produtos](Produtos) (texto "Produtos, marcas, categorias e mais") | Não | |
+| Transações | Abre [Compras](Compras) (texto "Compras, entradas e saídas") | Não | |
+| Requisições | Abre [Solicitações de Material](Solicitacoes-de-Material) | Não | |
+| Relatórios | Abre [Posicionamento de Estoque](Posicionamento-de-Estoque) | Não | |
+| Controle de Acesso | Abre [Usuários](Usuarios) (texto "Usuários e perfis") | Não | |
+| Dashboard Administrativo – Acessar | Abre o [Dashboard](Dashboard) | Não | Texto: "Acesse métricas, indicadores e relatórios gerenciais" |
 
 ## 6. Passo a passo das ações principais
 1. Entre no sistema.
@@ -43,4 +43,4 @@ Todo usuário logado. Os atalhos que aparecem dependem das permissões do seu pe
 ## 9. Veja também
 - [Primeiros Passos](Primeiros-Passos)
 - [Perfis e Permissões](Perfis-e-Permissoes)
-- [Dashboard](Paginas/Dashboard)
+- [Dashboard](Dashboard)

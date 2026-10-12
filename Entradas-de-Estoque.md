@@ -1,15 +1,15 @@
 # Entradas de Estoque
 
 ## 1. Para que serve esta tela
-Registra os produtos que chegam a um estoque e aumentam o saldo. A entrada pode ser baseada em uma [compra](Paginas/Compras) (categoria **Compra**) ou ser um acerto de saldo (categoria **Ajuste**). Também é aqui que você vê o detalhe de uma entrada, registra uma **devolução** ou **inativa** a entrada.
+Registra os produtos que chegam a um estoque e aumentam o saldo. A entrada pode ser baseada em uma [compra](Compras) (categoria **Compra**) ou ser um acerto de saldo (categoria **Ajuste**). Também é aqui que você vê o detalhe de uma entrada, registra uma **devolução** ou **inativa** a entrada.
 
 ## 2. Quem pode acessar
 Usuários com permissão para visualizar **Entradas de estoque**.
 
 ## 3. Como chegar até ela
 - Menu lateral: **Transações** > **Entrada de Estoque**.
-- Tela [Dashboard](Paginas/Dashboard): link **Ver entradas**.
-- Tela [Posicionamento de Estoque](Paginas/Posicionamento-de-Estoque): botão **Realizar entrada de estoque** (quando o estoque está vazio).
+- Tela [Dashboard](Dashboard): link **Ver entradas**.
+- Tela [Posicionamento de Estoque](Posicionamento-de-Estoque): botão **Realizar entrada de estoque** (quando o estoque está vazio).
 
 O título da lista é "Entradas de Estoque".
 
@@ -128,10 +128,10 @@ Para o funcionamento comum das listas, veja [Primeiros Passos](Primeiros-Passos)
 1. Na linha da entrada, abra o menu "…" e clique em **Ver detalhes**.
 
 **Registrar uma devolução**
-Veja o fluxo [Devolver Itens de uma Entrada](Fluxos/Devolver-Itens-de-uma-Entrada).
+Veja o fluxo [Devolver Itens de uma Entrada](Devolver-Itens-de-uma-Entrada).
 
 **Inativar uma entrada**
-Veja o fluxo [Inativar Entrada ou Excluir Saída](Fluxos/Inativar-Entrada-ou-Excluir-Saida).
+Veja o fluxo [Inativar Entrada ou Excluir Saída](Inativar-Entrada-ou-Excluir-Saida).
 
 ## 7. Mensagens e erros comuns
 - **"Entrada registrada com sucesso!"**: tudo certo.
@@ -148,14 +148,14 @@ Veja o fluxo [Inativar Entrada ou Excluir Saída](Fluxos/Inativar-Entrada-ou-Exc
 ## 8. Dicas
 > **Atenção:** ao inativar uma entrada, o saldo dos produtos é revertido. Uma entrada inativada não volta a ficar ativa.
 
-> **Atenção:** a seção **Devoluções** do detalhe sempre mostra "Nenhuma devolução registrada.", mesmo que já existam devoluções. Confira as devoluções em [Saídas de Estoque](Paginas/Saidas-de-Estoque), na categoria **Devolução**.
+> **Atenção:** a seção **Devoluções** do detalhe sempre mostra "Nenhuma devolução registrada.", mesmo que já existam devoluções. Confira as devoluções em [Saídas de Estoque](Saidas-de-Estoque), na categoria **Devolução**.
 
-> **Dica:** escolhendo a categoria **Compra**, os itens vêm da compra e não podem ser alterados. Se precisar mudar algo, corrija a [compra](Paginas/Compras) antes. Se trocar para **Ajuste**, os campos são limpos.
+> **Dica:** escolhendo a categoria **Compra**, os itens vêm da compra e não podem ser alterados. Se precisar mudar algo, corrija a [compra](Compras) antes. Se trocar para **Ajuste**, os campos são limpos.
 
 ## 9. Veja também
-- [Registrar Compra e Entrada de Estoque](Fluxos/Registrar-Compra-e-Entrada-de-Estoque)
-- [Registrar Entrada de Ajuste](Fluxos/Registrar-Entrada-de-Ajuste)
-- [Devolver Itens de uma Entrada](Fluxos/Devolver-Itens-de-uma-Entrada)
-- [Inativar Entrada ou Excluir Saída](Fluxos/Inativar-Entrada-ou-Excluir-Saida)
-- [Compras](Paginas/Compras)
-- [Saídas de Estoque](Paginas/Saidas-de-Estoque)
+- [Registrar Compra e Entrada de Estoque](Registrar-Compra-e-Entrada-de-Estoque)
+- [Registrar Entrada de Ajuste](Registrar-Entrada-de-Ajuste)
+- [Devolver Itens de uma Entrada](Devolver-Itens-de-uma-Entrada)
+- [Inativar Entrada ou Excluir Saída](Inativar-Entrada-ou-Excluir-Saida)
+- [Compras](Compras)
+- [Saídas de Estoque](Saidas-de-Estoque)

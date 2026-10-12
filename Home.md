@@ -17,45 +17,45 @@ Para quem usa o sistema no dia a dia: operadores de estoque, gestores e administ
 ### Começando
 - [Primeiros Passos](Primeiros-Passos): entrar, definir a senha, menu e como as listas e formulários funcionam
 - [Perfis e Permissões](Perfis-e-Permissoes): o que cada pessoa vê no sistema
-- [Início](Paginas/Inicio)
+- [Início](Inicio)
 
 ### Cadastros
-- [Produtos](Paginas/Produtos)
-- [Marcas](Paginas/Marcas)
-- [Categorias](Paginas/Categorias)
-- [Unidades de Medida](Paginas/Unidades-de-Medida)
-- [Estoques](Paginas/Estoques)
-- [Fornecedores](Paginas/Fornecedores)
-- [Departamentos](Paginas/Departamentos)
+- [Produtos](Produtos)
+- [Marcas](Marcas)
+- [Categorias](Categorias)
+- [Unidades de Medida](Unidades-de-Medida)
+- [Estoques](Estoques)
+- [Fornecedores](Fornecedores)
+- [Departamentos](Departamentos)
 
 ### Transações
-- [Compras](Paginas/Compras)
-- [Entradas de Estoque](Paginas/Entradas-de-Estoque)
-- [Saídas de Estoque](Paginas/Saidas-de-Estoque)
+- [Compras](Compras)
+- [Entradas de Estoque](Entradas-de-Estoque)
+- [Saídas de Estoque](Saidas-de-Estoque)
 
 ### Requisições
-- [Solicitações de Material](Paginas/Solicitacoes-de-Material)
+- [Solicitações de Material](Solicitacoes-de-Material)
 
 ### Relatórios
-- [Dashboard](Paginas/Dashboard)
-- [Posicionamento de Estoque](Paginas/Posicionamento-de-Estoque)
-- [Rastreamento de Produto](Paginas/Rastreamento-de-Produto)
+- [Dashboard](Dashboard)
+- [Posicionamento de Estoque](Posicionamento-de-Estoque)
+- [Rastreamento de Produto](Rastreamento-de-Produto)
 
 ### Controle de Acesso
-- [Usuários](Paginas/Usuarios)
-- [Perfis de Acesso](Paginas/Perfis-de-Acesso)
+- [Usuários](Usuarios)
+- [Perfis de Acesso](Perfis-de-Acesso)
 
 ### Passo a passo (fluxos)
-- [Cadastrar um Produto](Fluxos/Cadastrar-um-Produto)
-- [Registrar Compra e Entrada de Estoque](Fluxos/Registrar-Compra-e-Entrada-de-Estoque)
-- [Registrar Entrada de Ajuste](Fluxos/Registrar-Entrada-de-Ajuste)
-- [Registrar Saída de Estoque](Fluxos/Registrar-Saida-de-Estoque)
-- [Devolver Itens de uma Entrada](Fluxos/Devolver-Itens-de-uma-Entrada)
-- [Inativar Entrada ou Excluir Saída](Fluxos/Inativar-Entrada-ou-Excluir-Saida)
-- [Solicitar e Acompanhar Material](Fluxos/Solicitar-e-Acompanhar-Material)
-- [Consultar Saldo e Histórico de um Produto](Fluxos/Consultar-Saldo-e-Historico-de-um-Produto)
-- [Cadastrar Novo Usuário](Fluxos/Cadastrar-Novo-Usuario)
-- [Criar Perfil de Acesso](Fluxos/Criar-Perfil-de-Acesso)
+- [Cadastrar um Produto](Cadastrar-um-Produto)
+- [Registrar Compra e Entrada de Estoque](Registrar-Compra-e-Entrada-de-Estoque)
+- [Registrar Entrada de Ajuste](Registrar-Entrada-de-Ajuste)
+- [Registrar Saída de Estoque](Registrar-Saida-de-Estoque)
+- [Devolver Itens de uma Entrada](Devolver-Itens-de-uma-Entrada)
+- [Inativar Entrada ou Excluir Saída](Inativar-Entrada-ou-Excluir-Saida)
+- [Solicitar e Acompanhar Material](Solicitar-e-Acompanhar-Material)
+- [Consultar Saldo e Histórico de um Produto](Consultar-Saldo-e-Historico-de-um-Produto)
+- [Cadastrar Novo Usuário](Cadastrar-Novo-Usuario)
+- [Criar Perfil de Acesso](Criar-Perfil-de-Acesso)
 
 ### Consulta
 - [Glossário](Glossario)

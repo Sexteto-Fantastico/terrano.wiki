@@ -1,7 +1,7 @@
 # Departamentos
 
 ## 1. Para que serve esta tela
-Cadastra os departamentos da empresa e define um usuário responsável por cada um. O departamento do usuário é usado nas [solicitações de material](Paginas/Solicitacoes-de-Material).
+Cadastra os departamentos da empresa e define um usuário responsável por cada um. O departamento do usuário é usado nas [solicitações de material](Solicitacoes-de-Material).
 
 ## 2. Quem pode acessar
 Usuários com permissão para visualizar **Departamentos**.
@@ -65,10 +65,10 @@ Para o funcionamento comum das listas, veja [Primeiros Passos](Primeiros-Passos)
 - **"Departamento inválido"** ou **"Departamento não encontrado"**: o endereço está incorreto ou o registro não existe.
 
 ## 8. Dicas
-> **Dica:** cadastre os usuários antes se quiser indicar um responsável. Veja [Usuários](Paginas/Usuarios).
+> **Dica:** cadastre os usuários antes se quiser indicar um responsável. Veja [Usuários](Usuarios).
 
 > **Atenção:** salvar com "Sem responsável" pode não funcionar como esperado. Se aparecer um erro, tente escolher um usuário. *(A confirmar.)*
 
 ## 9. Veja também
-- [Usuários](Paginas/Usuarios)
-- [Solicitações de Material](Paginas/Solicitacoes-de-Material)
+- [Usuários](Usuarios)
+- [Solicitações de Material](Solicitacoes-de-Material)

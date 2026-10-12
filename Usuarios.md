@@ -8,7 +8,7 @@ Usuários com permissão para visualizar **Usuários**.
 
 ## 3. Como chegar até ela
 - Menu lateral: **Controle de Acesso** > **Usuário**.
-- Tela [Início](Paginas/Inicio): cartão **Controle de Acesso**.
+- Tela [Início](Inicio): cartão **Controle de Acesso**.
 
 O título da lista é "Usuários".
 
@@ -67,7 +67,7 @@ Esta lista não tem o filtro **Ativo**.
 ## 6. Passo a passo das ações principais
 
 **Cadastrar um usuário**
-Veja o fluxo [Cadastrar Novo Usuário](Fluxos/Cadastrar-Novo-Usuario).
+Veja o fluxo [Cadastrar Novo Usuário](Cadastrar-Novo-Usuario).
 
 **Alterar um usuário**
 1. Na linha do usuário, abra o menu "…" e clique em **Editar**.
@@ -87,10 +87,10 @@ Veja o fluxo [Cadastrar Novo Usuário](Fluxos/Cadastrar-Novo-Usuario).
 
 > **Dica:** nesta lista, uma linha inativa não fica riscada. Confira a chave **ativo**.
 
-> **Dica:** cadastre antes os [departamentos](Paginas/Departamentos) e os [perfis de acesso](Paginas/Perfis-de-Acesso).
+> **Dica:** cadastre antes os [departamentos](Departamentos) e os [perfis de acesso](Perfis-de-Acesso).
 
 ## 9. Veja também
-- [Cadastrar Novo Usuário](Fluxos/Cadastrar-Novo-Usuario)
-- [Perfis de Acesso](Paginas/Perfis-de-Acesso)
+- [Cadastrar Novo Usuário](Cadastrar-Novo-Usuario)
+- [Perfis de Acesso](Perfis-de-Acesso)
 - [Perfis e Permissões](Perfis-e-Permissoes)
-- [Departamentos](Paginas/Departamentos)
+- [Departamentos](Departamentos)

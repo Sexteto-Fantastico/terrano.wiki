@@ -8,7 +8,7 @@ Usuários com permissão para visualizar **Produtos**.
 
 ## 3. Como chegar até ela
 - Menu lateral: **Cadastros** > **Produto**.
-- Tela [Início](Paginas/Inicio): cartão **Cadastros**.
+- Tela [Início](Inicio): cartão **Cadastros**.
 
 O título da tela é "Produtos".
 
@@ -54,9 +54,9 @@ Para o funcionamento comum das listas, veja [Primeiros Passos](Primeiros-Passos)
 |---|---|---|---|
 | Nome do produto | Nome do produto ("Digite o nome do produto") | Sim | |
 | Código interno | Código usado pela empresa ("Digite o código interno") | Sim | |
-| Categoria | Categoria do produto | Sim | Escolha na lista. Veja [Categorias](Paginas/Categorias) |
-| Marca | Marca do produto | Sim | Escolha na lista. Veja [Marcas](Paginas/Marcas) |
-| Unidade de medida | Como o produto é contado | Sim | Aparece como "Nome (SÍMBOLO)". Veja [Unidades de Medida](Paginas/Unidades-de-Medida) |
+| Categoria | Categoria do produto | Sim | Escolha na lista. Veja [Categorias](Categorias) |
+| Marca | Marca do produto | Sim | Escolha na lista. Veja [Marcas](Marcas) |
+| Unidade de medida | Como o produto é contado | Sim | Aparece como "Nome (SÍMBOLO)". Veja [Unidades de Medida](Unidades-de-Medida) |
 | Estoque mínimo | Quantidade mínima desejada ("Mínimo") | Não | Número, a partir de 0 |
 | Estoque máximo | Quantidade máxima desejada ("Máximo") | Não | Número, a partir de 0 |
 | Descrição | Texto livre ("Descreva o produto") | Não | |
@@ -94,11 +94,11 @@ Para o funcionamento comum das listas, veja [Primeiros Passos](Primeiros-Passos)
 ## 8. Dicas
 > **Atenção:** na pergunta de exclusão, o texto diz que a ação "não pode ser desfeita". Na prática, o produto apenas é inativado e pode ser reativado pela chave **Ativo**. *(A confirmar.)*
 
-> **Dica:** informe o **Estoque mínimo** e o **Estoque máximo**. O sistema usa esses valores para indicar se o estoque está baixo ou em excesso no [Posicionamento de Estoque](Paginas/Posicionamento-de-Estoque).
+> **Dica:** informe o **Estoque mínimo** e o **Estoque máximo**. O sistema usa esses valores para indicar se o estoque está baixo ou em excesso no [Posicionamento de Estoque](Posicionamento-de-Estoque).
 
-> **Dica:** cadastre antes as [categorias](Paginas/Categorias), as [marcas](Paginas/Marcas) e as [unidades de medida](Paginas/Unidades-de-Medida).
+> **Dica:** cadastre antes as [categorias](Categorias), as [marcas](Marcas) e as [unidades de medida](Unidades-de-Medida).
 
 ## 9. Veja também
-- [Cadastrar um Produto](Fluxos/Cadastrar-um-Produto)
-- [Rastreamento de Produto](Paginas/Rastreamento-de-Produto)
+- [Cadastrar um Produto](Cadastrar-um-Produto)
+- [Rastreamento de Produto](Rastreamento-de-Produto)
 - [Glossário](Glossario)

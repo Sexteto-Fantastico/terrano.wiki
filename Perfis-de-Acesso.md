@@ -59,7 +59,7 @@ Enquanto as permissões carregam, aparece "Carregando permissões...". Em um per
 ## 6. Passo a passo das ações principais
 
 **Criar um perfil**
-Veja o fluxo [Criar Perfil de Acesso](Fluxos/Criar-Perfil-de-Acesso).
+Veja o fluxo [Criar Perfil de Acesso](Criar-Perfil-de-Acesso).
 
 **Alterar um perfil**
 1. Na linha do perfil, abra o menu "…" e clique em **Editar**.
@@ -83,6 +83,6 @@ Veja o fluxo [Criar Perfil de Acesso](Fluxos/Criar-Perfil-de-Acesso).
 > **Dica:** cada pessoa só vê no menu as telas liberadas pelo perfil. Veja [Perfis e Permissões](Perfis-e-Permissoes).
 
 ## 9. Veja também
-- [Criar Perfil de Acesso](Fluxos/Criar-Perfil-de-Acesso)
-- [Usuários](Paginas/Usuarios)
+- [Criar Perfil de Acesso](Criar-Perfil-de-Acesso)
+- [Usuários](Usuarios)
 - [Perfis e Permissões](Perfis-e-Permissoes)

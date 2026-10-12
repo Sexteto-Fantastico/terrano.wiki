@@ -8,7 +8,7 @@ Usuários com permissão para visualizar **Solicitações de material**.
 
 ## 3. Como chegar até ela
 - Menu lateral: **Requisições** > **Solicitação de Material**.
-- Tela [Início](Paginas/Inicio): cartão **Requisições**.
+- Tela [Início](Inicio): cartão **Requisições**.
 
 O título da lista é "Solicitação de Material".
 
@@ -104,7 +104,7 @@ O título da janela é "Histórico da solicitação #número" e a descrição é
 4. Clique em **Confirmar**.
 5. Confira o novo status na lista. O sistema não mostra mensagem de sucesso.
 
-Para o caminho completo, veja [Solicitar e Acompanhar Material](Fluxos/Solicitar-e-Acompanhar-Material).
+Para o caminho completo, veja [Solicitar e Acompanhar Material](Solicitar-e-Acompanhar-Material).
 
 ## 7. Mensagens e erros comuns
 - **"Solicitação criada com sucesso!"** / **"Solicitação atualizada com sucesso!"**: tudo certo.
@@ -118,12 +118,12 @@ Para o caminho completo, veja [Solicitar e Acompanhar Material](Fluxos/Solicitar
 
 > **Atenção:** o sistema não impede que qualquer pessoa com acesso à tela altere o status. Combine na sua empresa quem aprova ou nega.
 
-> **Atenção:** registrar uma solicitação **não** retira produtos do estoque. Para isso, registre uma [saída](Paginas/Saidas-de-Estoque) da categoria "Requisição de Material" e informe o número da solicitação em **ID da Requisição Interna**.
+> **Atenção:** registrar uma solicitação **não** retira produtos do estoque. Para isso, registre uma [saída](Saidas-de-Estoque) da categoria "Requisição de Material" e informe o número da solicitação em **ID da Requisição Interna**.
 
 > **Dica:** a lista de produtos mostra os primeiros 100 produtos ativos.
 
 ## 9. Veja também
-- [Solicitar e Acompanhar Material](Fluxos/Solicitar-e-Acompanhar-Material)
-- [Saídas de Estoque](Paginas/Saidas-de-Estoque)
-- [Departamentos](Paginas/Departamentos)
-- [Dashboard](Paginas/Dashboard)
+- [Solicitar e Acompanhar Material](Solicitar-e-Acompanhar-Material)
+- [Saídas de Estoque](Saidas-de-Estoque)
+- [Departamentos](Departamentos)
+- [Dashboard](Dashboard)

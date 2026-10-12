@@ -8,7 +8,7 @@ Usuários com permissão para visualizar **Saídas de estoque**.
 
 ## 3. Como chegar até ela
 - Menu lateral: **Transações** > **Saída de Estoque**.
-- Tela [Dashboard](Paginas/Dashboard): link **Ver saídas**.
+- Tela [Dashboard](Dashboard): link **Ver saídas**.
 
 O título da lista é "Saída de Estoque".
 
@@ -72,26 +72,26 @@ A lista não tem menu "…" nem tela de detalhe.
 5. Clique em **Salvar**. Aparece "Saída de estoque registrada com sucesso!" e o sistema volta à lista.
 
 **Excluir uma saída**
-Veja o fluxo [Inativar Entrada ou Excluir Saída](Fluxos/Inativar-Entrada-ou-Excluir-Saida).
+Veja o fluxo [Inativar Entrada ou Excluir Saída](Inativar-Entrada-ou-Excluir-Saida).
 
 ## 7. Mensagens e erros comuns
 - **"Saída de estoque registrada com sucesso!"**: tudo certo.
-- **"Erro ao registrar saída de estoque. Verifique o saldo disponível."**: o saldo do produto pode ser menor que a quantidade pedida. Confira o saldo em [Posicionamento de Estoque](Paginas/Posicionamento-de-Estoque) e ajuste a quantidade.
+- **"Erro ao registrar saída de estoque. Verifique o saldo disponível."**: o saldo do produto pode ser menor que a quantidade pedida. Confira o saldo em [Posicionamento de Estoque](Posicionamento-de-Estoque) e ajuste a quantidade.
 - **"Saída excluída com sucesso. O saldo foi estornado."**: a saída foi excluída e as quantidades voltaram ao estoque.
 - **"Erro ao excluir a saída."**: não foi possível excluir. Leia o texto do sistema.
 - **"A reativação de saída de estoque não é suportada."**: uma saída excluída não pode ser reativada.
 
 ## 8. Dicas
-> **Atenção:** a tela não mostra o saldo disponível nem calcula o total da saída. Consulte o saldo antes em [Posicionamento de Estoque](Paginas/Posicionamento-de-Estoque).
+> **Atenção:** a tela não mostra o saldo disponível nem calcula o total da saída. Consulte o saldo antes em [Posicionamento de Estoque](Posicionamento-de-Estoque).
 
 > **Atenção:** as categorias **Transferência entre Locais** e **Defeito / Avaria** não pedem estoque de destino. Para uma transferência, registre também a entrada no outro estoque. *(A confirmar.)*
 
 > **Atenção:** a linha de uma saída excluída não fica riscada, como acontece nas outras listas.
 
-> **Dica:** devoluções feitas pelo detalhe de uma [entrada](Paginas/Entradas-de-Estoque) aparecem aqui, na categoria **Devolução**.
+> **Dica:** devoluções feitas pelo detalhe de uma [entrada](Entradas-de-Estoque) aparecem aqui, na categoria **Devolução**.
 
 ## 9. Veja também
-- [Registrar Saída de Estoque](Fluxos/Registrar-Saida-de-Estoque)
-- [Inativar Entrada ou Excluir Saída](Fluxos/Inativar-Entrada-ou-Excluir-Saida)
-- [Solicitações de Material](Paginas/Solicitacoes-de-Material)
-- [Entradas de Estoque](Paginas/Entradas-de-Estoque)
+- [Registrar Saída de Estoque](Registrar-Saida-de-Estoque)
+- [Inativar Entrada ou Excluir Saída](Inativar-Entrada-ou-Excluir-Saida)
+- [Solicitações de Material](Solicitacoes-de-Material)
+- [Entradas de Estoque](Entradas-de-Estoque)

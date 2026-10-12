@@ -1,7 +1,7 @@
 # Marcas
 
 ## 1. Para que serve esta tela
-Cadastra as marcas dos produtos. Cada [produto](Paginas/Produtos) precisa de uma marca.
+Cadastra as marcas dos produtos. Cada [produto](Produtos) precisa de uma marca.
 
 ## 2. Quem pode acessar
 Usuários com permissão para visualizar **Marcas de produto**.
@@ -69,5 +69,5 @@ Para o funcionamento comum das listas, veja [Primeiros Passos](Primeiros-Passos)
 > **Dica:** cadastre as marcas antes de cadastrar os produtos.
 
 ## 9. Veja também
-- [Produtos](Paginas/Produtos)
-- [Cadastrar um Produto](Fluxos/Cadastrar-um-Produto)
+- [Produtos](Produtos)
+- [Cadastrar um Produto](Cadastrar-um-Produto)

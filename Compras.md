@@ -1,7 +1,7 @@
 # Compras
 
 ## 1. Para que serve esta tela
-Registra as compras feitas a fornecedores: quais produtos, em que quantidade e preço, a nota fiscal e as formas de pagamento. Uma compra pode ser usada depois para gerar uma [entrada de estoque](Paginas/Entradas-de-Estoque) com os itens já preenchidos.
+Registra as compras feitas a fornecedores: quais produtos, em que quantidade e preço, a nota fiscal e as formas de pagamento. Uma compra pode ser usada depois para gerar uma [entrada de estoque](Entradas-de-Estoque) com os itens já preenchidos.
 
 > **Atenção:** registrar uma compra **não** aumenta o saldo do estoque. O saldo só aumenta quando você registra a entrada de estoque.
 
@@ -10,8 +10,8 @@ Usuários com permissão para visualizar **Compras**.
 
 ## 3. Como chegar até ela
 - Menu lateral: **Transações** > **Compra**.
-- Tela [Dashboard](Paginas/Dashboard): link **Ver compras**.
-- Tela [Início](Paginas/Inicio): cartão **Transações**.
+- Tela [Dashboard](Dashboard): link **Ver compras**.
+- Tela [Início](Inicio): cartão **Transações**.
 
 O título da tela é "Compras".
 
@@ -122,7 +122,7 @@ Para o funcionamento comum das listas, veja [Primeiros Passos](Primeiros-Passos)
 > **Dica:** ao mudar a **Quantidade** ou o **Preço unitário**, o **Total** da linha é recalculado.
 
 ## 9. Veja também
-- [Registrar Compra e Entrada de Estoque](Fluxos/Registrar-Compra-e-Entrada-de-Estoque)
-- [Entradas de Estoque](Paginas/Entradas-de-Estoque)
-- [Fornecedores](Paginas/Fornecedores)
-- [Produtos](Paginas/Produtos)
+- [Registrar Compra e Entrada de Estoque](Registrar-Compra-e-Entrada-de-Estoque)
+- [Entradas de Estoque](Entradas-de-Estoque)
+- [Fornecedores](Fornecedores)
+- [Produtos](Produtos)

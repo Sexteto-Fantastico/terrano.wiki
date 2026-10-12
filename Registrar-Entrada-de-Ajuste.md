@@ -5,10 +5,10 @@ Aumentar o saldo de produtos no estoque sem usar uma compra, por exemplo para co
 
 ## 2. Antes de começar
 - Você precisa de permissão para visualizar Entradas de estoque.
-- Os produtos e o estoque de destino precisam estar cadastrados e ativos. Veja [Cadastrar um Produto](Fluxos/Cadastrar-um-Produto).
+- Os produtos e o estoque de destino precisam estar cadastrados e ativos. Veja [Cadastrar um Produto](Cadastrar-um-Produto).
 
 ## 3. Passo a passo
-1. Abra [Entradas de Estoque](Paginas/Entradas-de-Estoque) e clique em **Adicionar**.
+1. Abra [Entradas de Estoque](Entradas-de-Estoque) e clique em **Adicionar**.
 2. Em **Categoria**, escolha **Ajuste**.
 3. Confira a **Data de entrega** (não pode ser futura) e o **Estoque de destino**.
 4. Se quiser, escreva uma observação em **Anotações internas (opcional)**.
@@ -26,9 +26,9 @@ Aparece "Entrada registrada com sucesso!" e o detalhe da entrada abre. O saldo d
 - **"Nenhum produto encontrado."**: o produto pode estar inativo ou o nome digitado está diferente. Tente outra parte do nome.
 - **Não consigo remover a única linha**: a lixeira fica desabilitada quando há só um item.
 - **Mensagem de erro ao salvar**: leia o texto, corrija e tente de novo. Sem explicação, aparece "Erro ao registrar entrada de estoque."
-- **Registrei errado**: veja [Inativar Entrada ou Excluir Saída](Fluxos/Inativar-Entrada-ou-Excluir-Saida).
+- **Registrei errado**: veja [Inativar Entrada ou Excluir Saída](Inativar-Entrada-ou-Excluir-Saida).
 
 ## 6. Veja também
-- [Entradas de Estoque](Paginas/Entradas-de-Estoque)
-- [Registrar Compra e Entrada de Estoque](Fluxos/Registrar-Compra-e-Entrada-de-Estoque)
-- [Posicionamento de Estoque](Paginas/Posicionamento-de-Estoque)
+- [Entradas de Estoque](Entradas-de-Estoque)
+- [Registrar Compra e Entrada de Estoque](Registrar-Compra-e-Entrada-de-Estoque)
+- [Posicionamento de Estoque](Posicionamento-de-Estoque)

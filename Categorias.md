@@ -72,5 +72,5 @@ Para o funcionamento comum das listas, veja [Primeiros Passos](Primeiros-Passos)
 > **Dica:** se a categoria não tem pai, deixe o campo vazio.
 
 ## 9. Veja também
-- [Produtos](Paginas/Produtos)
-- [Cadastrar um Produto](Fluxos/Cadastrar-um-Produto)
+- [Produtos](Produtos)
+- [Cadastrar um Produto](Cadastrar-um-Produto)

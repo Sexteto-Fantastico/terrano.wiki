@@ -8,7 +8,7 @@ Usuários com permissão para visualizar o **Dashboard**.
 
 ## 3. Como chegar até ela
 - Menu lateral: **Relatórios** > **Dashboard**.
-- Tela [Início](Paginas/Inicio): botão **Acessar** em "Dashboard Administrativo".
+- Tela [Início](Inicio): botão **Acessar** em "Dashboard Administrativo".
 
 ## 4. Visão geral da tela
 - No topo, à direita: "Resumo de" seguido do mês e do ano atuais.
@@ -41,7 +41,7 @@ Mostra um selo azul com "N pendentes" e uma tabela com as colunas:
 | Status | Situação da solicitação |
 | Emissão | Data no formato dd/mm/aaaa |
 
-Aparecem no máximo as 10 primeiras pendentes. A tabela não tem links nem páginas. Para trabalhar uma solicitação, use [Solicitações de Material](Paginas/Solicitacoes-de-Material).
+Aparecem no máximo as 10 primeiras pendentes. A tabela não tem links nem páginas. Para trabalhar uma solicitação, use [Solicitações de Material](Solicitacoes-de-Material).
 
 ### Estoque Baixo
 - Lista os produtos com status **Baixo**, 5 por página, com "Página X de Y" e botões para trocar de página.
@@ -49,7 +49,7 @@ Aparecem no máximo as 10 primeiras pendentes. A tabela não tem links nem pági
   - menos de 25%: vermelha.
   - de 25% a menos de 50%: laranja.
   - 50% ou mais: verde.
-- O link **Ver mais** abre [Posicionamento de Estoque](Paginas/Posicionamento-de-Estoque).
+- O link **Ver mais** abre [Posicionamento de Estoque](Posicionamento-de-Estoque).
 - Sem produtos nessa situação: "Nenhum item com estoque baixo."
 
 ## 6. Passo a passo das ações principais
@@ -60,7 +60,7 @@ Aparecem no máximo as 10 primeiras pendentes. A tabela não tem links nem pági
 **Descobrir o que está com estoque baixo**
 1. Veja o bloco **Estoque Baixo**.
 2. Use os botões de página para ver mais produtos.
-3. Clique em **Ver mais** para abrir o [Posicionamento de Estoque](Paginas/Posicionamento-de-Estoque).
+3. Clique em **Ver mais** para abrir o [Posicionamento de Estoque](Posicionamento-de-Estoque).
 
 ## 7. Mensagens e erros comuns
 - **Tabela de pendentes com "Sem resultados."**: não há solicitações pendentes.
@@ -68,11 +68,11 @@ Aparecem no máximo as 10 primeiras pendentes. A tabela não tem links nem pági
 - **Você voltou para o Início**: seu perfil não tem permissão para o Dashboard.
 
 ## 8. Dicas
-> **Dica:** o contador "N pendentes" mostra no máximo 10. Para ver o total real, abra [Solicitações de Material](Paginas/Solicitacoes-de-Material) e filtre pelo status **Pendente**.
+> **Dica:** o contador "N pendentes" mostra no máximo 10. Para ver o total real, abra [Solicitações de Material](Solicitacoes-de-Material) e filtre pelo status **Pendente**.
 
 ## 9. Veja também
-- [Posicionamento de Estoque](Paginas/Posicionamento-de-Estoque)
-- [Solicitações de Material](Paginas/Solicitacoes-de-Material)
-- [Compras](Paginas/Compras)
-- [Entradas de Estoque](Paginas/Entradas-de-Estoque)
-- [Saídas de Estoque](Paginas/Saidas-de-Estoque)
+- [Posicionamento de Estoque](Posicionamento-de-Estoque)
+- [Solicitações de Material](Solicitacoes-de-Material)
+- [Compras](Compras)
+- [Entradas de Estoque](Entradas-de-Estoque)
+- [Saídas de Estoque](Saidas-de-Estoque)

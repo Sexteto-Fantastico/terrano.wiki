@@ -33,26 +33,26 @@ O item do menu só aparece se o seu perfil tem a permissão de **visualizar** a 
 | Perfil de Acesso | Usuários (a mesma permissão da tela Usuário) |
 
 - Um grupo inteiro do menu desaparece se você não tem acesso a nenhuma tela dele.
-- Na tela [Início](Paginas/Inicio), os atalhos também respeitam essas permissões.
+- Na tela [Início](Inicio), os atalhos também respeitam essas permissões.
 
 > **Atenção:** quem pode ver **Usuário** também vê **Perfil de Acesso**, porque as duas telas usam a mesma permissão.
 
 ## Se você não tem permissão
 
-- **Telas fora do seu perfil**: não aparecem no menu. Se você abrir o endereço direto, o sistema leva você de volta para a tela [Início](Paginas/Inicio), sem mensagem. *(A confirmar.)*
+- **Telas fora do seu perfil**: não aparecem no menu. Se você abrir o endereço direto, o sistema leva você de volta para a tela [Início](Inicio), sem mensagem. *(A confirmar.)*
 - **Ações como criar, editar ou excluir**: se o seu perfil não permite, o sistema recusa ao salvar e mostra a mensagem de erro na janela de resultado. *(A confirmar.)*
 
-> **Dica:** se faltar uma tela no seu menu, peça ao administrador para ajustar o seu perfil. Para isso, ele usa a tela [Perfis de Acesso](Paginas/Perfis-de-Acesso).
+> **Dica:** se faltar uma tela no seu menu, peça ao administrador para ajustar o seu perfil. Para isso, ele usa a tela [Perfis de Acesso](Perfis-de-Acesso).
 
 ## Quem cuida disso
 
 | Tarefa | Onde |
 |---|---|
-| Criar ou ajustar perfis e permissões | [Perfis de Acesso](Paginas/Perfis-de-Acesso) e o fluxo [Criar Perfil de Acesso](Fluxos/Criar-Perfil-de-Acesso) |
-| Associar um perfil a um usuário | [Usuários](Paginas/Usuarios) e o fluxo [Cadastrar Novo Usuário](Fluxos/Cadastrar-Novo-Usuario) |
+| Criar ou ajustar perfis e permissões | [Perfis de Acesso](Perfis-de-Acesso) e o fluxo [Criar Perfil de Acesso](Criar-Perfil-de-Acesso) |
+| Associar um perfil a um usuário | [Usuários](Usuarios) e o fluxo [Cadastrar Novo Usuário](Cadastrar-Novo-Usuario) |
 
 ## Veja também
 - [Primeiros Passos](Primeiros-Passos)
-- [Usuários](Paginas/Usuarios)
-- [Perfis de Acesso](Paginas/Perfis-de-Acesso)
+- [Usuários](Usuarios)
+- [Perfis de Acesso](Perfis-de-Acesso)
 - [Glossário](Glossario)

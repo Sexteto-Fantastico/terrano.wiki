@@ -1,7 +1,7 @@
 # Estoques
 
 ## 1. Para que serve esta tela
-Cadastra os **locais de estoque** (como almoxarifados), com nome, descrição e endereço. As [entradas](Paginas/Entradas-de-Estoque), [saídas](Paginas/Saidas-de-Estoque) e o [posicionamento](Paginas/Posicionamento-de-Estoque) usam esses locais.
+Cadastra os **locais de estoque** (como almoxarifados), com nome, descrição e endereço. As [entradas](Entradas-de-Estoque), [saídas](Saidas-de-Estoque) e o [posicionamento](Posicionamento-de-Estoque) usam esses locais.
 
 ## 2. Quem pode acessar
 Usuários com permissão para visualizar **Locais de estoque**.
@@ -77,6 +77,6 @@ O bloco de endereço tem o texto "Preencha o endereço completo do estoque."
 > **Dica:** ao registrar uma entrada ou uma saída, o sistema já escolhe o primeiro estoque da lista. Confira se é o estoque certo.
 
 ## 9. Veja também
-- [Entradas de Estoque](Paginas/Entradas-de-Estoque)
-- [Saídas de Estoque](Paginas/Saidas-de-Estoque)
-- [Posicionamento de Estoque](Paginas/Posicionamento-de-Estoque)
+- [Entradas de Estoque](Entradas-de-Estoque)
+- [Saídas de Estoque](Saidas-de-Estoque)
+- [Posicionamento de Estoque](Posicionamento-de-Estoque)

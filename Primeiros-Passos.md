@@ -30,7 +30,7 @@ Quando o seu cadastro é criado, você recebe uma **senha temporária**. Se o si
 
 ## Conhecer a tela
 
-Depois de entrar, você vê a tela [Início](Paginas/Inicio) e, à esquerda, o **menu lateral**.
+Depois de entrar, você vê a tela [Início](Inicio) e, à esquerda, o **menu lateral**.
 
 ### Menu lateral
 
@@ -38,11 +38,11 @@ O menu lateral é organizado em grupos. Todos começam abertos:
 
 | Grupo | Telas |
 |---|---|
-| Cadastros | [Produto](Paginas/Produtos), [Marca](Paginas/Marcas), [Categoria](Paginas/Categorias), [Unidade de Medida](Paginas/Unidades-de-Medida), [Estoque](Paginas/Estoques), [Fornecedor](Paginas/Fornecedores), [Departamento](Paginas/Departamentos) |
-| Transações | [Compra](Paginas/Compras), [Entrada de Estoque](Paginas/Entradas-de-Estoque), [Saída de Estoque](Paginas/Saidas-de-Estoque) |
-| Requisições | [Solicitação de Material](Paginas/Solicitacoes-de-Material) |
-| Relatórios | [Dashboard](Paginas/Dashboard), [Posicionamento de estoque](Paginas/Posicionamento-de-Estoque), [Rastreamento de Produto](Paginas/Rastreamento-de-Produto) |
-| Controle de Acesso | [Usuário](Paginas/Usuarios), [Perfil de Acesso](Paginas/Perfis-de-Acesso) |
+| Cadastros | [Produto](Produtos), [Marca](Marcas), [Categoria](Categorias), [Unidade de Medida](Unidades-de-Medida), [Estoque](Estoques), [Fornecedor](Fornecedores), [Departamento](Departamentos) |
+| Transações | [Compra](Compras), [Entrada de Estoque](Entradas-de-Estoque), [Saída de Estoque](Saidas-de-Estoque) |
+| Requisições | [Solicitação de Material](Solicitacoes-de-Material) |
+| Relatórios | [Dashboard](Dashboard), [Posicionamento de estoque](Posicionamento-de-Estoque), [Rastreamento de Produto](Rastreamento-de-Produto) |
+| Controle de Acesso | [Usuário](Usuarios), [Perfil de Acesso](Perfis-de-Acesso) |
 
 ![Menu lateral do Terrano com os grupos e a caixa Filtrar menu](imagens/menu-lateral.png)
 
@@ -115,5 +115,5 @@ Ao clicar em **Adicionar** ou em **Editar**, abre um formulário.
 ## Veja também
 - [Home](Home)
 - [Perfis e Permissões](Perfis-e-Permissoes)
-- [Início](Paginas/Inicio)
+- [Início](Inicio)
 - [Glossário](Glossario)

@@ -1,7 +1,7 @@
 # Fornecedores
 
 ## 1. Para que serve esta tela
-Cadastra os fornecedores de quem a empresa compra produtos, com razão social, CNPJ, contatos e endereço. Os fornecedores são usados em [Compras](Paginas/Compras) e [Entradas de Estoque](Paginas/Entradas-de-Estoque).
+Cadastra os fornecedores de quem a empresa compra produtos, com razão social, CNPJ, contatos e endereço. Os fornecedores são usados em [Compras](Compras) e [Entradas de Estoque](Entradas-de-Estoque).
 
 ## 2. Quem pode acessar
 Usuários com permissão para visualizar **Fornecedores**.
@@ -80,5 +80,5 @@ Para o funcionamento comum das listas, veja [Primeiros Passos](Primeiros-Passos)
 > **Dica:** digite apenas os números do CNPJ e do telefone. O sistema coloca a pontuação.
 
 ## 9. Veja também
-- [Compras](Paginas/Compras)
-- [Entradas de Estoque](Paginas/Entradas-de-Estoque)
+- [Compras](Compras)
+- [Entradas de Estoque](Entradas-de-Estoque)

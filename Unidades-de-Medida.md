@@ -1,7 +1,7 @@
 # Unidades de Medida
 
 ## 1. Para que serve esta tela
-Cadastra as formas de contar os produtos, como unidade, quilograma, litro ou caixa. Cada [produto](Paginas/Produtos) precisa de uma unidade de medida.
+Cadastra as formas de contar os produtos, como unidade, quilograma, litro ou caixa. Cada [produto](Produtos) precisa de uma unidade de medida.
 
 ## 2. Quem pode acessar
 Usuários com permissão para visualizar **Unidades de medida**.
@@ -74,6 +74,6 @@ Para entender o funcionamento comum das listas, veja [Primeiros Passos](Primeiro
 > **Atenção:** nas telas de produto, a unidade aparece como "Nome (símbolo)", por exemplo "Quilo (KG)".
 
 ## 9. Veja também
-- [Produtos](Paginas/Produtos)
-- [Cadastrar um Produto](Fluxos/Cadastrar-um-Produto)
+- [Produtos](Produtos)
+- [Cadastrar um Produto](Cadastrar-um-Produto)
 - [Glossário](Glossario)
